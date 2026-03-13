@@ -1,0 +1,22 @@
+{
+  "name": "tomorrow-weather",
+  "description": "Real-time, forecast, historical weather, air quality, alerts, and more via the Tomorrow.io API.",
+  "version": "1.0.0",
+  "author": {
+    "name": "chidinwaka"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/chidinwaka/tomorrow-weather-plugin",
+  "repository": "https://github.com/chidinwaka/tomorrow-weather-plugin",
+  "keywords": ["weather", "forecast", "climate", "tomorrow.io", "air-quality", "alerts"],
+  "category": "external-integrations",
+  "mcpServers": {
+    "tomorrow-weather": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/index.js"],
+      "env": {
+        "TOMORROW_API_KEY": "${TOMORROW_API_KEY}"
+      }
+    }
+  }
+}

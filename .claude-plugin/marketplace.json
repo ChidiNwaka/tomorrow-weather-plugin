@@ -1,0 +1,25 @@
+{
+  "name": "tomorrow-weather-marketplace",
+  "owner": {
+    "name": "chidinwaka"
+  },
+  "metadata": {
+    "description": "A Claude Code plugin marketplace for the tomorrow-weather plugin — powered by the Tomorrow.io API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tomorrow-weather",
+      "source": "./",
+      "description": "Real-time, forecast, historical weather, air quality, alerts, and more via Tomorrow.io.",
+      "version": "1.0.0",
+      "author": {
+        "name": "chidinwaka"
+      },
+      "license": "MIT",
+      "category": "external-integrations",
+      "tags": ["weather", "forecast", "climate", "tomorrow.io", "air-quality", "alerts"],
+      "repository": "https://github.com/chidinwaka/tomorrow-weather-plugin"
+    }
+  ]
+}
