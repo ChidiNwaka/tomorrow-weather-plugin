@@ -14,7 +14,7 @@
   "mcpServers": {
     "tomorrow-weather": {
       "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/index.js"],
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/dist/index.js"],
       "env": {
         "TOMORROW_API_KEY": "${TOMORROW_API_KEY}"
       }
