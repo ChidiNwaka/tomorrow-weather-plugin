@@ -10,7 +10,7 @@
   "repository": "https://github.com/chidinwaka/tomorrow-weather-plugin",
   "keywords": ["weather", "forecast", "climate", "tomorrow.io", "air-quality", "alerts"],
   "category": "external-integrations",
-  "skills": "./skills",
+  "commands": "./skills",
   "mcpServers": {
     "tomorrow-weather": {
       "command": "node",
